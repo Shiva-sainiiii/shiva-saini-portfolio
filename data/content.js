@@ -18,7 +18,7 @@ export const wa = (t = "Hi Shiva, I want a website for my business") =>
 
 // Hero signboard ki do lines. Yahin se badlo (har line chhoti rakho, mobile par bhi ek line mein aani chahiye).
 // Hero ke neeche stats. clients: happy clients ka number (khali rakhoge to hide ho jayega).
-export const heroStats = { clients: "3+" };
+export const heroStats = { clients: "7+" };
 export const heroLines = ["Your business,", "Now online."];
 
 // result: jab asli number/line ho tab bharo (khali = row hide). image = desktop screenshot, mobile = phone screenshot (dono public/shots/ me hain).
@@ -40,6 +40,7 @@ export const services = [
   ["Google Business Setup", "Show up on Google Search and Maps for local customers."],
   ["WhatsApp Business Setup", "Business profile, catalog and quick replies, set up properly."],
   ["Insta Business Boost", "A business-ready Instagram profile and growth support."],
+  ["Meta Ads Management", "Facebook and Instagram ad campaigns set up, targeted and tracked, so your budget brings real enquiries and calls."],
   ["Local SEO", "Titles, pages, sitemap and Google profile set up so people in your city can find you."],
   ["Hosting, Domain & Deployment", "Domain, hosting and deployment set up and looked after, so the site stays online and fast."],
 ];
@@ -51,6 +52,7 @@ export const process = [
 // [naam, stack, description, live link, code link, [screenshots]] — screenshots public/shots/ me rakho
 export const projects = [
   ["EasyDevOps", "Next.js · GitHub OAuth · Platform APIs", "Deploy from chat, no CLI: GitHub, Vercel, Netlify and Render on phone and laptop.", "https://easydevops.vercel.app", "", ["/shots/easydevops.webp"]],
+  ["Nidaan Setu", "Hackathon · Web app · Team of 4", "Built as team leader at the Geeta University hackathon: a district diagnostic referral network that sends MRI, CT or ECHO tests to nearby labs with a free slot, so patients stop waiting weeks.", "https://nidaansetu.vercel.app", "", []],
   ["CodeAgent", "Vanilla JS · AI API", "Mobile-first coding assistant with live preview and self-testing.", "https://codeagentai.vercel.app/", "https://github.com/Shiva-sainiiii/Code-Editor-Ai", []],
   ["Code Editor AI", "AI · Web app", "AI-assisted code editor in the browser.", "https://code-editor-ai-taupe.vercel.app/", "", []],
   ["Code Editor AI 2", "AI · Web app", "Second build of the AI code editor.", "https://codeeditorai-blush.vercel.app/", "", []],
@@ -96,8 +98,9 @@ export const askChips = ["What did you build for Dr. Sapna?", "Which stack do yo
 export const aiContext = `You are Shiva Saini's portfolio assistant. Answer briefly and only from this info.
 Shiva is a full-stack developer (Next.js, Supabase, AI) from Kharkhoda, Haryana, with 3 web internships.
 Client work: Dr. Sapna's Dental Care, Rohtak: clinic website, admin panel she runs herself, Gemini chatbot.
-Services: website development, AI automation setup, custom CRM, AI chatbot, web app and admin panel, Google Business setup, WhatsApp Business setup, Insta business boost, local SEO, hosting/domain/deployment. Templates: dentist, gym, jeweller, cafe, real estate.
+Services: website development, AI automation setup, custom CRM, AI chatbot, web app and admin panel, Google Business setup, WhatsApp Business setup, Insta business boost, Meta Ads management (Facebook and Instagram ads), local SEO, hosting/domain/deployment. Templates: dentist, gym, jeweller, cafe, real estate.
 Process: free demo first, then build, then launch.
+Hackathon: Shiva led a team of 4 at Geeta University and built Nidaan Setu (nidaansetu.vercel.app), a district diagnostic referral network. Shiva now has 7+ happy clients.
 Projects: EasyDevOps (deploy from chat to GitHub, Vercel, Netlify and Render, no CLI, English and Hinglish, on phone and laptop), CodeAgent, Snake Rush, Blog Website.\nFree courses on this site at /courses: Python, JavaScript, HTML and CSS, SQL, Git and GitHub, Cloud Computing, Generative AI and Prompting, and Get Your Local Business Online. Each has chapters, copyable code, outputs, quizzes and a scorecard.
 For pricing or hiring, tell them to message Shiva on WhatsApp (${site.phone}). If unsure, say so.`;
 
@@ -109,6 +112,7 @@ export const homeFaq = [
   ["What do you build websites with?", "Next.js, Supabase and AI tools where they actually help, like a chatbot that answers customer questions."],
   ["Do you offer AI automation or a custom CRM?", "Yes. I set up AI automation (for example WhatsApp enquiry replies and lead sorting) and build custom CRMs and admin panels around how your business works. Message me on WhatsApp and I will suggest what fits."],
   ["Are the courses really free?", "Yes. All the courses (Python, JavaScript, HTML and CSS, SQL, Git, Cloud Computing, AI prompting and local business marketing) are free, with no sign-up. Your progress and quiz scores are saved only in your own browser."],
+  ["Do you run Meta (Facebook and Instagram) ads?", "Yes. Meta Ads Management is one of my services: campaign setup, audience targeting and tracking, so your ad budget brings real enquiries. Message me on WhatsApp to discuss."],
   ["Do you also set up Google Business and WhatsApp Business?", "Yes. Google Business Setup and WhatsApp Business Setup are part of what I do, so customers can find you on Google and message you."],
   ["How do I contact you?", `Message me on WhatsApp at ${site.phone}, or email ${site.email}.`],
 ];

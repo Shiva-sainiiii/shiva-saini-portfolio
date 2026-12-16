@@ -8,3 +8,4 @@ export const ChatbotIcon = (p) => (<S {...p}><path d="M21 12a8 8 0 0 1-11.6 7.1L
 export const DashboardIcon = (p) => (<S {...p}><rect x="3" y="3" width="8" height="9" rx="2" /><rect x="13" y="3" width="8" height="5" rx="2" /><rect x="13" y="11" width="8" height="10" rx="2" /><rect x="3" y="15" width="8" height="6" rx="2" /></S>);
 export const SearchIcon = (p) => (<S {...p}><circle cx="10.5" cy="10.5" r="6.5" /><path d="m20 20-4.9-4.9" /><path d="M8 12.5l2-2.5 1.5 1.5L14 8.5" /></S>);
 export const CloudIcon = (p) => (<S {...p}><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 17.9 8.6 4.7 4.7 0 0 1 17.5 18z" /></S>);
+export const AdsIcon = (p) => (<S {...p}><path d="M3 10v4a1 1 0 0 0 1 1h3l9 5V4L7 9H4a1 1 0 0 0-1 1z" /><path d="M19.5 9a4.5 4.5 0 0 1 0 6" /><path d="M7 15l1.2 5h2.6L9.8 16" /></S>);

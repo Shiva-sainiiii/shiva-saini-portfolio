@@ -4,7 +4,7 @@ import ProjectList from "@/components/ProjectList";
 import Rotator from "@/components/Rotator";
 import TradeIcon from "@/components/TradeIcons";
 import Link from "next/link";
-import { AutomationIcon, CrmIcon, ChatbotIcon, DashboardIcon, SearchIcon, CloudIcon } from "@/components/ServiceIcons";
+import { AutomationIcon, CrmIcon, ChatbotIcon, DashboardIcon, SearchIcon, CloudIcon, AdsIcon } from "@/components/ServiceIcons";
 import { courses, hours } from "@/data/courses";
 import Faq from "@/components/Faq";
 import { trades } from "@/data/trades";
@@ -101,7 +101,7 @@ export function Services() {
     <section id="services" className="sec wall chalk">
       <h2 className="d">What I do</h2>
       <div className="svc">
-        {services.map(([a, b]) => { const Ic = { "Website Development": WebsiteIcon, "AI Automation Setup": AutomationIcon, "Custom CRM": CrmIcon, "AI Chatbot": ChatbotIcon, "Web App & Admin Panel": DashboardIcon, "Google Business Setup": Google, "WhatsApp Business Setup": WhatsApp, "Insta Business Boost": Instagram, "Local SEO": SearchIcon, "Hosting, Domain & Deployment": CloudIcon }[a]; return (<div key={a} className="svc-row"><div className="svc-n">{Ic && <span className="svc-ico"><Ic size={34} /></span>}<span>{a}</span></div><div className="svc-d">{b}</div></div>); })}
+        {services.map(([a, b]) => { const Ic = { "Website Development": WebsiteIcon, "AI Automation Setup": AutomationIcon, "Custom CRM": CrmIcon, "AI Chatbot": ChatbotIcon, "Web App & Admin Panel": DashboardIcon, "Google Business Setup": Google, "WhatsApp Business Setup": WhatsApp, "Insta Business Boost": Instagram, "Meta Ads Management": AdsIcon, "Local SEO": SearchIcon, "Hosting, Domain & Deployment": CloudIcon }[a]; return (<div key={a} className="svc-row"><div className="svc-n">{Ic && <span className="svc-ico"><Ic size={34} /></span>}<span>{a}</span></div><div className="svc-d">{b}</div></div>); })}
       </div>
       <div className="stickers">
         <span className="small b">Demo sites for</span>
