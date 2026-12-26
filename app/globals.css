@@ -744,4 +744,11 @@ body{line-height:1.65}
 @keyframes mo-blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
 @media (max-width:820px){.split.mo{grid-template-columns:1fr;gap:36px}}
 @media (prefers-reduced-motion:reduce){.mo-dev *{animation:none!important;transition:none!important}}
-.mo-tags .sticker{background:#fff}
+/* momo: theme-safe colours */
+.mo-dev{color:#121316;border-color:#3a3d45;box-shadow:0 18px 40px #0006}
+.mo-bar{background:#121316;color:#F4F3EE}
+.mo-row{border-color:#121316}
+.mo-say span{background:#121316;color:#F4F3EE}
+.mo-loop li{border-top-color:rgba(127,127,127,.35)}
+.mo-loop li.on{border-top-color:var(--yel)}
+.mo-tabs .btn[aria-pressed="true"]{background:var(--yel);color:#0A0A0C;border-color:var(--yel)}

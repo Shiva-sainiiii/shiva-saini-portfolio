@@ -57,7 +57,7 @@ export default function Momo() {
   }, [i, play, seen, d]);
 
   return (
-    <section id="momo" className="sec wall yel">
+    <section id="momo" className="sec wall chalk">
       <div className="split mo">
         <div>
           <span className="mk">AI agent project</span>
