@@ -53,7 +53,7 @@ export default function ProjectList() {
       <div className={`khata ${all ? "all" : ""}`} onMouseLeave={() => setActive(null)}>
         {projects.map(([n, stack, d, live, code, imgs = []], i) => (
           <div key={n} className="k-row" onMouseEnter={(e) => enter(i, e, imgs.length > 0)} onMouseMove={move}>
-            <div className="k-n">{n === "EasyDevOps" ? <a href="#easydevops">{n}</a> : n}</div>
+            <div className="k-n">{n === "EasyDevOps" ? <a href="#easydevops">{n}</a> : n.startsWith("Momo") ? <a href="#momo">{n}</a> : n}</div>
             <div><b>{stack}</b><div>{d}</div></div>
             <div className="k-l">
               {ok(live) && <a href={live} target="_blank" rel="noreferrer">Live ↗</a>}

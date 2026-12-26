@@ -4,6 +4,7 @@ import AskAI from "@/components/AskAI";
 import Feedback from "@/components/Feedback";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
+import Momo from "@/components/Momo";
 import { Hero, Sapna, Templates, Services, Process, Projects, EasyDevOps, About, Certificates, CoursesTeaser, FaqSection, Contact } from "@/components/Sections";
 import { homeFaq, site } from "@/data/content";
 
@@ -42,6 +43,7 @@ export default function Home() {
         <Process />
         <Projects />
         <EasyDevOps />
+        <Momo />
         <About />
         <Certificates />
         <CoursesTeaser />

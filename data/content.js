@@ -52,6 +52,8 @@ export const process = [
 // [naam, stack, description, live link, code link, [screenshots]] — screenshots public/shots/ me rakho
 export const projects = [
   ["EasyDevOps", "Next.js · GitHub OAuth · Platform APIs", "Deploy from chat, no CLI: GitHub, Vercel, Netlify and Render on phone and laptop.", "https://easydevops.vercel.app", "", ["/shots/easydevops.webp"]],
+  ["Momo for Android", "Kotlin · Accessibility · Gemini", "Floating voice assistant that runs tasks on your phone and asks before sending or deleting.", "", "https://github.com/Shiva-sainiiii/pocketbot", []],
+  ["Momo for Windows", "Python · UI Automation · Gemini", "Speak or type in Hinglish and it operates Windows for you.", "", "https://github.com/Shiva-sainiiii/pocketbot-window", []],
   ["Nidaan Setu", "Hackathon · Web app · Team of 4", "Built as team leader at the Geeta University hackathon: a district diagnostic referral network that sends MRI, CT or ECHO tests to nearby labs with a free slot, so patients stop waiting weeks.", "https://nidaansetu.vercel.app", "", []],
   ["CodeAgent", "Vanilla JS · AI API", "Mobile-first coding assistant with live preview and self-testing.", "https://codeagentai.vercel.app/", "https://github.com/Shiva-sainiiii/Code-Editor-Ai", []],
   ["Code Editor AI", "AI · Web app", "AI-assisted code editor in the browser.", "https://code-editor-ai-taupe.vercel.app/", "", []],
@@ -101,7 +103,7 @@ Client work: Dr. Sapna's Dental Care, Rohtak: clinic website, admin panel she ru
 Services: website development, AI automation setup, custom CRM, AI chatbot, web app and admin panel, Google Business setup, WhatsApp Business setup, Insta business boost, Meta Ads management (Facebook and Instagram ads), local SEO, hosting/domain/deployment. Templates: dentist, gym, jeweller, cafe, real estate.
 Process: free demo first, then build, then launch.
 Hackathon: Shiva led a team of 4 at Geeta University and built Nidaan Setu (nidaansetu.vercel.app), a district diagnostic referral network. Shiva now has 7+ happy clients.
-Projects: EasyDevOps (deploy from chat to GitHub, Vercel, Netlify and Render, no CLI, English and Hinglish, on phone and laptop), CodeAgent, Snake Rush, Blog Website.\nFree courses on this site at /courses: Python, JavaScript, HTML and CSS, SQL, Git and GitHub, Cloud Computing, Generative AI and Prompting, and Get Your Local Business Online. Each has chapters, copyable code, outputs, quizzes and a scorecard.
+Projects: EasyDevOps (deploy from chat to GitHub, Vercel, Netlify and Render, no CLI, English and Hinglish, on phone and laptop), CodeAgent, Snake Rush, Blog Website, and Momo (AI agent that controls an Android phone or a Windows PC by Hinglish voice or text).\nFree courses on this site at /courses: Python, JavaScript, HTML and CSS, SQL, Git and GitHub, Cloud Computing, Generative AI and Prompting, and Get Your Local Business Online. Each has chapters, copyable code, outputs, quizzes and a scorecard.
 For pricing or hiring, tell them to message Shiva on WhatsApp (${site.phone}). If unsure, say so.`;
 
 // Home page ke FAQ. Visible bhi hain aur Google ke liye FAQ schema bhi inse banta hai.
