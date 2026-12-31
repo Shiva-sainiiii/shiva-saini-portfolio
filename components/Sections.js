@@ -258,14 +258,22 @@ export function KhusNoor() {
     <section id="khusnoor" className="sec wall chalk">
       <span className="mk">Client project</span>
       <h2 className="d">KhusNoor Makeup Studio</h2>
-      <p className="lead">Live website for a home-service makeup studio in Haryana and Delhi NCR.</p>
-      <ul>
-        <li>Service packages, galleries and before/after slider</li>
-        <li>Booking confirmed on WhatsApp</li>
-        <li>AI chatbot, customer feedback and admin panel</li>
-        <li>SEO set up for local search</li>
-      </ul>
-      <a className="btn" href="https://khusnoormakeup.in" target="_blank" rel="noreferrer">Open live site ↗</a>
+      <div className="split">
+        <div>
+          <p className="lead">Live website for a home-service makeup studio in Haryana and Delhi NCR.</p>
+          <ul>
+            <li>Service packages, galleries and before/after slider</li>
+            <li>Booking confirmed on WhatsApp</li>
+            <li>AI chatbot, customer feedback and admin panel</li>
+            <li>SEO set up for local search</li>
+          </ul>
+          <a className="btn" href="https://khusnoormakeup.in" target="_blank" rel="noreferrer">Open live site ↗</a>
+        </div>
+        <div className="shots-wrap">
+          <div className="browser"><div className="browser-bar"><i /><i /><i /></div><img style={{ display: "block", width: "100%" }} src="/shots/khusnoor-desktop.webp" alt="KhusNoor Makeup Studio website on desktop, built by Shiva Saini" loading="lazy" decoding="async" /></div>
+          <div className="sphone"><img src="/shots/khusnoor-mobile.jpg" alt="KhusNoor Makeup Studio website on a mobile phone" loading="lazy" decoding="async" /></div>
+        </div>
+      </div>
     </section>
   );
 }
