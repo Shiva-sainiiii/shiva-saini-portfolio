@@ -5,7 +5,7 @@ import Feedback from "@/components/Feedback";
 import Footer from "@/components/Footer";
 import JsonLd from "@/components/JsonLd";
 import Momo from "@/components/Momo";
-import { Hero, Sapna, Templates, Services, Process, Projects, EasyDevOps, About, Certificates, CoursesTeaser, FaqSection, Contact } from "@/components/Sections";
+import { Hero, Sapna, Templates, Services, Process, Projects, EasyDevOps, About, Certificates, CoursesTeaser, KhusNoor, ClientWork, FaqSection, Contact } from "@/components/Sections";
 import { homeFaq, site } from "@/data/content";
 
 const base = process.env.NEXT_PUBLIC_SITE_URL || "https://shivasainiportfolio.vercel.app";
@@ -38,6 +38,8 @@ export default function Home() {
       <main>
         <Hero />
         <Sapna />
+        <KhusNoor />
+        <ClientWork />
         <Templates />
         <Services />
         <Process />

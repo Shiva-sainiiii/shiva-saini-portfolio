@@ -252,3 +252,32 @@ export function CoursesTeaser() {
     </section>
   );
 }
+
+export function KhusNoor() {
+  return (
+    <section id="khusnoor" className="sec wall chalk">
+      <span className="mk">Client project</span>
+      <h2 className="d">KhusNoor Makeup Studio</h2>
+      <p className="lead">Live website for a home-service makeup studio in Haryana and Delhi NCR.</p>
+      <ul>
+        <li>Service packages, galleries and before/after slider</li>
+        <li>Booking confirmed on WhatsApp</li>
+        <li>AI chatbot, customer feedback and admin panel</li>
+        <li>SEO set up for local search</li>
+      </ul>
+      <a className="btn" href="https://khusnoormakeup.in" target="_blank" rel="noreferrer">Open live site ↗</a>
+    </section>
+  );
+}
+
+export function ClientWork() {
+  const items = [["3", "Google Business Profiles managed for clients"], ["1", "Client’s Meta Ads, Instagram, Facebook and Google profile handled"]];
+  return (
+    <section id="client-work" className="sec wall chalk">
+      <h2 className="d">Ongoing client work</h2>
+      <div style={{ display: "grid", gap: 16, gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))" }}>
+        {items.map(([n, t]) => (<div key={t} style={{ border: "2px solid currentColor", borderRadius: 16, padding: 24 }}><b style={{ fontSize: 56, lineHeight: 1 }}>{n}</b><p>{t}</p></div>))}
+      </div>
+    </section>
+  );
+}
