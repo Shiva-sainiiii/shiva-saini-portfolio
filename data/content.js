@@ -64,14 +64,14 @@ export const clientWork = {
   text: "Work I currently handle for clients.",
   cards: [
     {
-      number: "3",
+      number: "12",
       title: "Google Business Profiles",
       text: "Managed for clients, so local customers can find them.",
       icons: ["google"],
       tags: ["Google Search", "Google Maps"],
     },
     {
-      number: "1",
+      number: "7",
       title: "Social media + ads client",
       text: "Meta Ads, Instagram, Facebook and Google profile, all handled by me.",
       icons: ["ads", "instagram", "google"],
