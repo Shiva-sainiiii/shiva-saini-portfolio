@@ -1,7 +1,7 @@
 "use client";
 import { useEffect } from "react";
 
-const SEL = ".sec > .d, .sec > .between, .bill, .browser, .rate, .svc-row, .ticket, .k-row, .note, .vcard, .exp-row, .frame, .phone, .slip, .mapbox, .open-sign, .stickers";
+const SEL = ".sec > .d, .sec > .between, .bill, .browser, .rate, .svc-row, .ticket, .k-row, .note, .vcard, .exp-row, .frame, .phone, .slip, .mapbox, .open-sign, .stickers, .cw-card";
 
 export default function ScrollFX() {
   useEffect(() => {

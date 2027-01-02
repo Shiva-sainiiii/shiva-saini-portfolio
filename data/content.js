@@ -21,8 +21,69 @@ export const wa = (t = "Hi Shiva, I want a website for my business") =>
 export const heroStats = { clients: "7+" };
 export const heroLines = ["Your business,", "Now online."];
 
-// result: jab asli number/line ho tab bharo (khali = row hide). image = desktop screenshot, mobile = phone screenshot (dono public/shots/ me hain).
-export const sapna = { result: "", image: "/shots/sapna-desktop.webp", mobile: "/shots/sapna-mobile.jpg" };
+// ===== CLIENT PROJECTS (Dr. Sapna aur KhusNoor) =====
+// title: heading ki lines. rows: card ki lines [naam, value]; value khali rakhoge to line hide ho jayegi.
+// image = desktop screenshot, mobile = phone screenshot (public/shots/ me rakho). image "" karoge to screenshots hide.
+export const sapna = {
+  title: ["Dr. Sapna's", "Dental Care"],
+  billNo: "Bill no. 001 · Rohtak",
+  text: "A full clinic website with an admin panel the doctor runs herself, and an AI chatbot that answers patients.",
+  rows: [
+    ["Result", ""], // jab asli number/line ho tab bharo
+    ["Stack", "Next.js · Admin panel · Gemini chatbot"],
+    ["My role", "Design · build · launch"],
+  ],
+  url: site.sapnaUrl,
+  image: "/shots/sapna-desktop.webp",
+  mobile: "/shots/sapna-mobile.jpg",
+  alt: "Dr. Sapna's Dental Care clinic website in Rohtak, built by Shiva Saini",
+};
+
+export const khusnoor = {
+  title: ["KhusNoor", "Makeup Studio"],
+  billNo: "Bill no. 002 · Delhi NCR",
+  text: "A live website for a home-service makeup studio, with online booking, an AI chatbot and an admin panel.",
+  rows: [
+    ["Booking", "Confirmed on WhatsApp"],
+    ["Showcase", "Packages · Gallery · Before/after"],
+    ["Extras", "AI chatbot · Feedback · Admin panel"],
+    ["SEO", "Set up for local search"],
+  ],
+  url: "https://khusnoormakeup.in",
+  image: "/shots/khusnoor-desktop.webp",
+  mobile: "/shots/khusnoor-mobile.jpg",
+  alt: "KhusNoor Makeup Studio website, built by Shiva Saini",
+};
+
+// ===== ONGOING CLIENT WORK =====
+// Naya card chahiye to ek { ... } block copy karke paste karo. Card hatana ho to block delete karo.
+// icons me yahi naam chalenge: "google", "ads", "instagram", "whatsapp", "website"
+export const clientWork = {
+  badge: "Live right now",
+  title: "Ongoing client work",
+  text: "Work I currently handle for clients.",
+  cards: [
+    {
+      number: "3",
+      title: "Google Business Profiles",
+      text: "Managed for clients, so local customers can find them.",
+      icons: ["google"],
+      tags: ["Google Search", "Google Maps"],
+    },
+    {
+      number: "1",
+      title: "Social media + ads client",
+      text: "Meta Ads, Instagram, Facebook and Google profile, all handled by me.",
+      icons: ["ads", "instagram", "google"],
+      tags: ["Meta Ads", "Instagram", "Facebook", "Google profile"],
+    },
+  ],
+  // Client ke naam dikhane ho to yahan likho (khali = hide). Client se puch kar hi likhna.
+  // Example: { name: "ABC Salon", work: "Google profile", link: "https://..." },
+  clients: [],
+  button: "Get this for your business",
+  message: "Hi Shiva, I want you to manage my business online",
+};
 
 export const templates = [
   { name: "Dentist", text: "Clinic site with booking, treatments and a chatbot.", c: ["#0e5a6b", "#7fe3f0"], demo: "https://egsite.vercel.app/samples/dental/3d/index.html" },

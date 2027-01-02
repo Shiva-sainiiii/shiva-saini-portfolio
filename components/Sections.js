@@ -1,4 +1,4 @@
-import { site, wa, heroLines, heroStats, sapna, templates, services, process, projects, easy, experience, certs } from "@/data/content";
+import { site, wa, heroLines, heroStats, sapna, templates, services, process, projects, easy, experience, certs, khusnoor, clientWork } from "@/data/content";
 import { Mail, Phone, Pin, GearInfinity, LinkedIn, GitHub, WhatsApp, Instagram, Google, WebsiteIcon } from "@/components/Icons";
 import ProjectList from "@/components/ProjectList";
 import Rotator from "@/components/Rotator";
@@ -45,30 +45,31 @@ export function Hero() {
   );
 }
 
-export function Sapna() {
+function CaseStudy({ id, d }) {
   return (
-    <section id="work" className="sec wall chalk">
-      <h2 className="d one-line">Dr. Sapna's<br className="dbr" /> Dental Care</h2>
-      <div className={`split ${sapna.image ? "" : "one"}`}>
+    <section id={id} className="sec wall chalk">
+      <h2 className="d one-line">{d.title[0]}<br className="dbr" /> {d.title[1]}</h2>
+      <div className={`split ${d.image ? "" : "one"}`}>
         <div className="bill">
           <div className="stamp">Live</div>
-          <div className="bill-h">Bill no. 001 · Rohtak</div>
-          <p className="bill-d">A full clinic website with an admin panel the doctor runs herself, and an AI chatbot that answers patients.</p>
-          {sapna.result && <Row a="Result" b={sapna.result} red />}
-          <Row a="Stack" b="Next.js · Admin panel · Gemini chatbot" />
-          <Row a="My role" b="Design · build · launch" />
-          <a className="btn" href={site.sapnaUrl} target="_blank" rel="noreferrer">Open live site ↗</a>
+          <div className="bill-h">{d.billNo}</div>
+          <p className="bill-d">{d.text}</p>
+          {d.rows.filter(([, v]) => v).map(([k, v]) => <Row key={k} a={k} b={v} red={k === "Result"} />)}
+          {ok(d.url) && <a className="btn" href={d.url} target="_blank" rel="noreferrer">Open live site ↗</a>}
         </div>
-        {sapna.image && (
+        {d.image && (
           <div className="shots-wrap">
-            <div className="browser"><div className="browser-bar"><i /><i /><i /></div><img src={sapna.image} alt="Dr. Sapna's Dental Care clinic website in Rohtak, built by Shiva Saini" loading="lazy" decoding="async" style={{ display: "block", width: "100%" }} /></div>
-            {sapna.mobile && <div className="sphone"><img src={sapna.mobile} alt="Dr. Sapna's Dental Care website on a mobile phone" loading="lazy" decoding="async" /></div>}
+            <div className="browser"><div className="browser-bar"><i /><i /><i /></div><img src={d.image} alt={d.alt} loading="lazy" decoding="async" style={{ display: "block", width: "100%" }} /></div>
+            {d.mobile && <div className="sphone"><img src={d.mobile} alt={`${d.alt} (mobile view)`} loading="lazy" decoding="async" /></div>}
           </div>
         )}
       </div>
     </section>
   );
 }
+
+export const Sapna = () => <CaseStudy id="work" d={sapna} />;
+export const KhusNoor = () => <CaseStudy id="khusnoor" d={khusnoor} />;
 
 export function Templates() {
   return (
@@ -253,39 +254,37 @@ export function CoursesTeaser() {
   );
 }
 
-export function KhusNoor() {
-  return (
-    <section id="khusnoor" className="sec wall chalk">
-      <span className="mk">Client project</span>
-      <h2 className="d">KhusNoor Makeup Studio</h2>
-      <div className="split">
-        <div>
-          <p className="lead">Live website for a home-service makeup studio in Haryana and Delhi NCR.</p>
-          <ul>
-            <li>Service packages, galleries and before/after slider</li>
-            <li>Booking confirmed on WhatsApp</li>
-            <li>AI chatbot, customer feedback and admin panel</li>
-            <li>SEO set up for local search</li>
-          </ul>
-          <a className="btn" href="https://khusnoormakeup.in" target="_blank" rel="noreferrer">Open live site ↗</a>
-        </div>
-        <div className="shots-wrap">
-          <div className="browser"><div className="browser-bar"><i /><i /><i /></div><img style={{ display: "block", width: "100%" }} src="/shots/khusnoor-desktop.webp" alt="KhusNoor Makeup Studio website on desktop, built by Shiva Saini" loading="lazy" decoding="async" /></div>
-          <div className="sphone"><img src="/shots/khusnoor-mobile.jpg" alt="KhusNoor Makeup Studio website on a mobile phone" loading="lazy" decoding="async" /></div>
-        </div>
-      </div>
-    </section>
-  );
-}
+const cwIcons = { google: Google, ads: AdsIcon, instagram: Instagram, whatsapp: WhatsApp, website: WebsiteIcon };
 
 export function ClientWork() {
-  const items = [["3", "Google Business Profiles managed for clients"], ["1", "Client’s Meta Ads, Instagram, Facebook and Google profile handled"]];
+  const c = clientWork;
   return (
-    <section id="client-work" className="sec wall chalk">
-      <h2 className="d">Ongoing client work</h2>
-      <div style={{ display: "grid", gap: 16, gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))" }}>
-        {items.map(([n, t]) => (<div key={t} style={{ border: "2px solid currentColor", borderRadius: 16, padding: 24 }}><b style={{ fontSize: 56, lineHeight: 1 }}>{n}</b><p>{t}</p></div>))}
+    <section id="client-work" className="sec wall ink">
+      <span className="cw-badge"><i />{c.badge}</span>
+      <h2 className="d">{c.title}</h2>
+      <p className="lead">{c.text}</p>
+      <div className="cw-grid">
+        {c.cards.map((x) => (
+          <article key={x.title} className="cw-card">
+            <div className="cw-top">
+              <b className="cw-num">{x.number}</b>
+              <div className="cw-icons" aria-hidden="true">{x.icons.map((n) => { const Ic = cwIcons[n]; return Ic ? <span key={n}><Ic size={22} /></span> : null; })}</div>
+            </div>
+            <h3>{x.title}</h3>
+            <p>{x.text}</p>
+            <ul>{x.tags.map((t) => <li key={t}>{t}</li>)}</ul>
+          </article>
+        ))}
       </div>
+      {c.clients.length > 0 && (
+        <div className="cw-clients">
+          {c.clients.map((x) => {
+            const inner = <><b>{x.name}</b><span>{x.work}</span></>;
+            return ok(x.link) ? <a key={x.name} href={x.link} target="_blank" rel="noreferrer">{inner}</a> : <div key={x.name}>{inner}</div>;
+          })}
+        </div>
+      )}
+      <div><a className="btn" href={wa(c.message)} target="_blank" rel="noreferrer">{c.button} →</a></div>
     </section>
   );
 }
